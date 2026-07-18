@@ -1,0 +1,40 @@
+<<<<<<< HEAD
+#blog_area{
+  background: $bgColor;
+  .child_blog{
+    flex-basis: 32%;
+    transition: 0.3s;
+    img{
+      display: block;
+    }
+    .blog_info{
+      background: $whiteColor;
+      padding: 25px;
+      h4{
+        color: $bkColor;
+        font-size: 25px;
+        text-transform: uppercase;
+      }
+    }
+  }
+=======
+#blog_area{
+  background: $bgColor;
+  .child_blog{
+    flex-basis: 32%;
+    transition: 0.3s;
+    img{
+      display: block;
+    }
+    .blog_info{
+      background: $whiteColor;
+      padding: 25px;
+      h4{
+        color: $bkColor;
+        font-size: 25px;
+        text-transform: uppercase;
+      }
+    }
+  }
+>>>>>>> 9fd786e2bf343004c56462f3dc02499dcf13bb22
+}

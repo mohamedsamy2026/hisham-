@@ -1,0 +1,65 @@
+<<<<<<< HEAD
+#service_area {
+  background: $bgColor;
+  .child_service {
+    padding: 40px;
+    background: $whiteColor;
+    flex-basis: 32%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ddd;
+    transition: 0.5s;
+    i {
+      color: $pColor;
+      font-size: 45px;
+      margin-bottom: 20px;
+    }
+    h4 {
+      color: $bkColor;
+      font-size: 25px;
+      text-transform: uppercase;
+    }
+    &:hover {
+      background: $bkColor;
+      i {
+        color: $sColor;
+      }
+      h4,
+      p {
+        color: $whiteColor;
+      }
+    }
+  }
+}
+=======
+#service_area {
+  background: $bgColor;
+  .child_service {
+    padding: 40px;
+    background: $whiteColor;
+    flex-basis: 32%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ddd;
+    transition: 0.5s;
+    i {
+      color: $pColor;
+      font-size: 45px;
+      margin-bottom: 20px;
+    }
+    h4 {
+      color: $bkColor;
+      font-size: 25px;
+      text-transform: uppercase;
+    }
+    &:hover {
+      background: $bkColor;
+      i {
+        color: $sColor;
+      }
+      h4,
+      p {
+        color: $whiteColor;
+      }
+    }
+  }
+}
+>>>>>>> 9fd786e2bf343004c56462f3dc02499dcf13bb22
